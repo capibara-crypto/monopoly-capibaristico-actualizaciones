@@ -1,18 +1,24 @@
 {
-  "versionCode": 25,
-  "versionName": "1.4.0-demo",
-  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.4.0.apk",
-  "sha256": "bf0884777e3652d45e565abbf865f35b58ec96353efc697f2888116f1f914903",
+  "versionCode": 26,
+  "versionName": "1.5.0-demo",
+  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.0.apk",
+  "sha256": "e8b515bb34dd2b94ebbe5cadefcb0fb14d910e18a296712471cece6898a108b0",
   "novedades": {
     "agregado": [
-      "Modo en linea: sala con codigo de 4 numeros sin cuentas",
-      "Chat de texto en linea",
-      "Reconexion automatica si se cae la conexion"
+      "Notas de voz ilimitadas en el chat en linea con microfono claro y brillante",
+      "Sonidos de grabar y enviar nota de voz"
     ],
-    "corregido": [],
-    "quitado": [],
+    "corregido": [
+      "La compra se anuncia antes que el pedido de billete del banco",
+      "Frases sin pausas largas ni cortes",
+      "Anuncios del rival al dia y coordinados con sus sonidos",
+      "Tirar dados inmediato en tu turno, sin aviso de espera"
+    ],
+    "quitado": [
+      "El aviso de acciones se anunciaran en orden"
+    ],
     "cambiado": [
-      "El modo sin internet sigue igual"
+      "Donar billetes al banco ahora explica que pasa si das o no das"
     ]
   }
 }

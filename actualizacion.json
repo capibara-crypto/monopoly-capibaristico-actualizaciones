@@ -1,24 +1,15 @@
 {
-  "versionCode": 26,
-  "versionName": "1.5.0-demo",
-  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.0.apk",
-  "sha256": "e8b515bb34dd2b94ebbe5cadefcb0fb14d910e18a296712471cece6898a108b0",
+  "versionCode": 27,
+  "versionName": "1.5.1-demo",
+  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.1.apk",
+  "sha256": "f1ddeb8701446448b831fa64bb901b6505b36728f886498e85c8165e26abfcd1",
   "novedades": {
-    "agregado": [
-      "Notas de voz ilimitadas en el chat en linea con microfono claro y brillante",
-      "Sonidos de grabar y enviar nota de voz"
-    ],
+    "agregado": [],
     "corregido": [
-      "La compra se anuncia antes que el pedido de billete del banco",
-      "Frases sin pausas largas ni cortes",
-      "Anuncios del rival al dia y coordinados con sus sonidos",
-      "Tirar dados inmediato en tu turno, sin aviso de espera"
+      "Cero atraso: tu turno solo empieza con los anuncios al dia, nada atrasado ni un poco",
+      "Derribar muchas casas se anuncia en un solo anuncio completo"
     ],
-    "quitado": [
-      "El aviso de acciones se anunciaran en orden"
-    ],
-    "cambiado": [
-      "Donar billetes al banco ahora explica que pasa si das o no das"
-    ]
+    "quitado": [],
+    "cambiado": []
   }
 }

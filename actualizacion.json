@@ -1,15 +1,19 @@
 {
-  "versionCode": 27,
-  "versionName": "1.5.1-demo",
-  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.1.apk",
-  "sha256": "f1ddeb8701446448b831fa64bb901b6505b36728f886498e85c8165e26abfcd1",
+  "versionCode": 28,
+  "versionName": "1.5.2-demo",
+  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.2.apk",
+  "sha256": "b94af50daaa9abbd8bdb457a401e46913420b21ef424b124478fea5e54c7b2d1",
   "novedades": {
     "agregado": [],
     "corregido": [
-      "Cero atraso: tu turno solo empieza con los anuncios al dia, nada atrasado ni un poco",
-      "Derribar muchas casas se anuncia en un solo anuncio completo"
+      "Anuncios frase por frase fluidos, cero atraso",
+      "Frases duplicadas corregidas en todo el juego",
+      "El boton de billete al banco solo aparece en el momento"
     ],
-    "quitado": [],
+    "quitado": [
+      "Frases que dicen donde estan los botones",
+      "Tu cantidad en anuncios del rival"
+    ],
     "cambiado": []
   }
 }

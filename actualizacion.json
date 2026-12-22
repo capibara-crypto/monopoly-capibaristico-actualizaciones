@@ -1,19 +1,18 @@
 {
-  "versionCode": 24,
-  "versionName": "1.3.1-demo",
-  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.3.1.apk",
-  "sha256": "7cb72a662ef49f57df9ee932c46168d75c7d7734276783c916d8bcc3bc3c26ba",
+  "versionCode": 25,
+  "versionName": "1.4.0-demo",
+  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.4.0.apk",
+  "sha256": "bf0884777e3652d45e565abbf865f35b58ec96353efc697f2888116f1f914903",
   "novedades": {
     "agregado": [
-      "Actualizaciones automaticas desde GitHub: el juego avisa solo cuando hay version nueva",
-      "Tablero de 60 casillas con Zona sin coches, Bano publico, Tablero invertido y Ruleta del barrio"
+      "Modo en linea: sala con codigo de 4 numeros sin cuentas",
+      "Chat de texto en linea",
+      "Reconexion automatica si se cae la conexion"
     ],
-    "corregido": [
-      "Festival Latino ahora da los 100 capimonedas que anuncia"
-    ],
+    "corregido": [],
     "quitado": [],
     "cambiado": [
-      "El tablero paso de 56 a 60 casillas sin quitar ninguna"
+      "El modo sin internet sigue igual"
     ]
   }
 }

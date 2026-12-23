@@ -1,16 +1,14 @@
 {
-  "versionCode": 30,
-  "versionName": "1.5.4-demo",
-  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.4.apk",
-  "sha256": "98492dc3a8c2c85d870ed3f4e4be0cad8d64eccd890e25b4d98f09f110ba718c",
+  "versionCode": 31,
+  "versionName": "1.5.5-demo",
+  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.5.apk",
+  "sha256": "91598b6ba3473859ff93bf0eb3000a0cbef297b05d17d08a497c6325a61659ac",
   "novedades": {
     "agregado": [
-      "Boton Iniciar partida para el anfitrion"
+      "Diagnostico de conexion con error exacto"
     ],
     "corregido": [
-      "La partida en linea inicia aunque se pierdan mensajes",
-      "Compatible entre versiones con modo en linea",
-      "Abrir desde el instalador reforzado"
+      "Conexion en linea por la puerta segura de las paginas web, con servidores de respaldo"
     ],
     "quitado": [],
     "cambiado": []

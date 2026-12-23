@@ -1,19 +1,16 @@
 {
-  "versionCode": 28,
-  "versionName": "1.5.2-demo",
-  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.2.apk",
-  "sha256": "b94af50daaa9abbd8bdb457a401e46913420b21ef424b124478fea5e54c7b2d1",
+  "versionCode": 29,
+  "versionName": "1.5.3-demo",
+  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.3.apk",
+  "sha256": "d4fcacbf4b1441e61ef6c6180cab6b6147ddc018bd8bcd64c57d167be4485b29",
   "novedades": {
-    "agregado": [],
+    "agregado": [
+      "Estado de la sala y boton Revisar conexion de la sala"
+    ],
     "corregido": [
-      "Anuncios frase por frase fluidos, cero atraso",
-      "Frases duplicadas corregidas en todo el juego",
-      "El boton de billete al banco solo aparece en el momento"
+      "La partida en linea empieza sola al entrar tu amiga, sin depender de un solo mensaje"
     ],
-    "quitado": [
-      "Frases que dicen donde estan los botones",
-      "Tu cantidad en anuncios del rival"
-    ],
+    "quitado": [],
     "cambiado": []
   }
 }

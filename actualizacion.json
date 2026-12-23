@@ -1,14 +1,16 @@
 {
-  "versionCode": 29,
-  "versionName": "1.5.3-demo",
-  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.3.apk",
-  "sha256": "d4fcacbf4b1441e61ef6c6180cab6b6147ddc018bd8bcd64c57d167be4485b29",
+  "versionCode": 30,
+  "versionName": "1.5.4-demo",
+  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/monopoly-capibaristico-actualizaciones/main/Monopoly-Capibaristico-1.5.4.apk",
+  "sha256": "98492dc3a8c2c85d870ed3f4e4be0cad8d64eccd890e25b4d98f09f110ba718c",
   "novedades": {
     "agregado": [
-      "Estado de la sala y boton Revisar conexion de la sala"
+      "Boton Iniciar partida para el anfitrion"
     ],
     "corregido": [
-      "La partida en linea empieza sola al entrar tu amiga, sin depender de un solo mensaje"
+      "La partida en linea inicia aunque se pierdan mensajes",
+      "Compatible entre versiones con modo en linea",
+      "Abrir desde el instalador reforzado"
     ],
     "quitado": [],
     "cambiado": []
